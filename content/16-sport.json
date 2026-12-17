@@ -1,0 +1,22 @@
+{
+  "category": { "id": "sport", "name": "Sport", "icon": "🏅", "hue": 100, "weight": 1, "order": 16 },
+  "questions": [
+    { "id": "spo-001", "r": "de", "q": "Wie oft wurde die deutsche Fußballnationalmannschaft der Männer Weltmeister?", "a": "4", "alt": ["viermal", "4 mal"], "w": ["3", "5", "2"],
+      "x": "1954 in der Schweiz, 1974 in Deutschland, 1990 in Italien und 2014 in Brasilien. Die WM 2026 gewann Spanien.", "stand": "Dezember 2026" },
+    { "id": "spo-002", "r": "welt", "q": "Wie viele Spieler einer Fußballmannschaft stehen gleichzeitig auf dem Feld?", "a": "11", "w": ["10", "12", "9"],
+      "x": "Zehn Feldspieler und ein Torwart. Beim Handball sind es sieben, beim Basketball fünf." },
+    { "id": "spo-003", "r": "welt", "q": "Wie oft finden Olympische Sommerspiele statt?", "a": "Alle 4 Jahre", "alt": ["alle vier Jahre", "4", "vier"],
+      "w": ["Alle 2 Jahre", "Alle 3 Jahre", "Alle 5 Jahre"],
+      "x": "Die Winterspiele finden ebenfalls alle vier Jahre statt, aber um zwei Jahre versetzt. Die nächsten Sommerspiele sind 2028 in Los Angeles." },
+    { "id": "spo-004", "r": "eu", "q": "Wo fanden 1896 die ersten Olympischen Spiele der Neuzeit statt?", "a": "Athen", "w": ["Paris", "London", "Olympia"],
+      "x": "Der Franzose Pierre de Coubertin belebte die antike Idee neu. Die Spiele der Antike fanden in Olympia statt – daher der Name." },
+    { "id": "spo-005", "t": "num", "r": "welt", "q": "Wie lang ist ein Marathonlauf?", "a": 42.195, "unit": "km", "min": 20, "max": 60, "step": 0.1, "tol": 0.5,
+      "x": "Genau 42,195 km. Die Legende erzählt von einem Boten, der nach der Schlacht bei Marathon nach Athen lief. Die heutige Länge geht auf die Spiele 1908 in London zurück und wurde 1921 offiziell festgelegt.", "wp": "Marathonlauf" },
+    { "id": "spo-006", "r": "welt", "q": "Wie viele Ringe hat das olympische Symbol?", "a": "5", "w": ["4", "6", "7"],
+      "x": "Die fünf verschlungenen Ringe stehen für die fünf Kontinente, die durch die Spiele verbunden sind." },
+    { "id": "spo-007", "r": "welt", "q": "In welcher Sportart ist Wimbledon eines der vier Grand-Slam-Turniere?", "a": "Tennis", "w": ["Golf", "Badminton", "Squash"],
+      "x": "Die vier Grand Slams: Australian Open, French Open, Wimbledon (auf Rasen) und US Open. Wimbledon ist das älteste Tennisturnier der Welt (seit 1877)." },
+    { "id": "spo-008", "lvl": 2, "r": "welt", "q": "Wie viele Punkte bringt ein Touchdown im American Football?", "a": "6", "w": ["3", "7", "2"],
+      "x": "Danach darf das Team einen Extrapunkt (1 Punkt per Kick) oder eine Two-Point-Conversion (2 Punkte) versuchen. Ein Field Goal zählt 3 Punkte." }
+  ]
+}

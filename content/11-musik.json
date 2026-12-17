@@ -1,0 +1,41 @@
+{
+  "category": { "id": "musik", "name": "Musik", "icon": "🎼", "hue": 280, "weight": 2, "order": 11 },
+  "questions": [
+    { "id": "mus-001", "r": "eu", "q": "Wer komponierte die „Ode an die Freude“ im Schlusssatz der 9. Sinfonie?", "a": "Ludwig van Beethoven", "alt": ["Beethoven"],
+      "w": ["Wolfgang Amadeus Mozart", "Johann Sebastian Bach", "Joseph Haydn"],
+      "x": "Den Text schrieb Friedrich Schiller. Die Melodie ist heute die Hymne der Europäischen Union. Beethoven war beim Komponieren fast vollständig taub." },
+    { "id": "mus-002", "r": "eu", "q": "Wer komponierte die Oper „Die Zauberflöte“?", "a": "Wolfgang Amadeus Mozart", "alt": ["Mozart"],
+      "w": ["Ludwig van Beethoven", "Richard Wagner", "Giuseppe Verdi"],
+      "x": "Die Oper wurde 1791 in Wien uraufgeführt, wenige Wochen vor Mozarts Tod mit nur 35 Jahren." },
+    { "id": "mus-003", "r": "welt", "q": "Wie viele Saiten hat eine klassische Gitarre?", "a": "6", "w": ["4", "5", "7"],
+      "x": "In der Standardstimmung: E – A – D – G – H – E. Ein E-Bass hat meist 4 Saiten.", "m": "Eine Alte Dame Geht Heute Einkaufen." },
+    { "id": "mus-004", "r": "eu", "q": "Aus welcher Stadt stammen die Beatles?", "a": "Liverpool", "w": ["London", "Manchester", "Birmingham"],
+      "x": "John Lennon, Paul McCartney, George Harrison und Ringo Starr wurden in den 1960ern zur erfolgreichsten Band der Musikgeschichte. Erste Bühnenerfahrung sammelten sie in Hamburg." },
+    { "id": "mus-005", "r": "de", "q": "In welcher Stadt finden die Richard-Wagner-Festspiele statt?", "a": "Bayreuth", "w": ["Salzburg", "München", "Weimar"],
+      "x": "Wagner ließ das Festspielhaus eigens für seine Opern bauen, es wurde 1876 eröffnet. Auf Karten wartet man teils jahrelang." },
+    { "id": "mus-006", "r": "welt", "q": "Aus wie vielen Linien besteht ein Notensystem?", "a": "5", "w": ["4", "6", "7"],
+      "x": "Die fünf Linien und vier Zwischenräume zeigen die Tonhöhe an. Mit Hilfslinien lassen sich höhere und tiefere Töne notieren." },
+    { "id": "mus-007", "r": "welt", "q": "Welcher Musiker wurde „King of Pop“ genannt?", "a": "Michael Jackson", "alt": ["Jackson"],
+      "w": ["Elvis Presley", "Prince", "Freddie Mercury"],
+      "x": "Sein Album „Thriller“ (1982) gilt als meistverkauftes Album aller Zeiten. Elvis Presley war dagegen der „King of Rock ’n’ Roll“." },
+    { "id": "mus-008", "r": "eu", "q": "Welcher Epoche wird Johann Sebastian Bach zugeordnet?", "a": "Barock", "w": ["Klassik", "Romantik", "Renaissance"],
+      "x": "Bach (1685–1750) gilt als Vollender des Barock. Sein Todesjahr 1750 markiert oft das Ende dieser Epoche." },
+    { "id": "mus-009", "r": "eu", "q": "Wer komponierte „Die vier Jahreszeiten“?", "a": "Antonio Vivaldi", "alt": ["Vivaldi"],
+      "w": ["Georg Friedrich Händel", "Johann Sebastian Bach", "Arcangelo Corelli"],
+      "x": "Die vier Violinkonzerte entstanden um 1720. Der Venezianer Vivaldi malte darin Vogelgesang, Gewitter und Eis mit Musik nach." },
+    { "id": "mus-010", "lvl": 2, "r": "welt", "q": "Zu welcher Instrumentengruppe gehört das Saxophon?", "a": "Holzblasinstrumente", "alt": ["Holzbläser", "Holzblasinstrument"],
+      "w": ["Blechblasinstrumente", "Streichinstrumente", "Schlaginstrumente"],
+      "x": "Obwohl es aus Metall ist: Der Ton entsteht wie bei der Klarinette mit einem Rohrblatt (aus Schilfrohr) am Mundstück. Entscheidend ist die Art der Tonerzeugung, nicht das Material." },
+    { "id": "mus-011", "t": "order", "r": "eu", "q": "Sortiere diese Komponisten nach ihrem Geburtsjahr.", "hint": "Tippe den frühesten zuerst an.",
+      "items": [
+        { "l": "Johann Sebastian Bach", "v": 1685, "d": "1685" },
+        { "l": "Wolfgang Amadeus Mozart", "v": 1756, "d": "1756" },
+        { "l": "Ludwig van Beethoven", "v": 1770, "d": "1770" },
+        { "l": "Richard Wagner", "v": 1813, "d": "1813" }
+      ],
+      "x": "Damit hast du auch die Epochen: Bach steht für den Barock, Mozart für die Klassik, Beethoven für den Übergang zur Romantik und Wagner für die Spätromantik." },
+    { "id": "mus-012", "lvl": 2, "r": "de", "q": "Wer komponierte die Melodie der deutschen Nationalhymne?", "a": "Joseph Haydn", "alt": ["Haydn"],
+      "w": ["Ludwig van Beethoven", "Wolfgang Amadeus Mozart", "Johannes Brahms"],
+      "x": "Haydn schrieb die Melodie 1797 als Hymne für den österreichischen Kaiser. Den Text dichtete Hoffmann von Fallersleben 1841 – heute wird nur die dritte Strophe gesungen." }
+  ]
+}

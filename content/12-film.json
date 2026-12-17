@@ -1,0 +1,27 @@
+{
+  "category": { "id": "film", "name": "Film, Medien & Popkultur", "icon": "🎬", "hue": 330, "weight": 1, "order": 12 },
+  "questions": [
+    { "id": "fil-001", "r": "welt", "q": "Wie heißt der wichtigste Filmpreis der USA, der jedes Jahr in Los Angeles verliehen wird?", "a": "Oscar", "alt": ["Academy Award", "Oscars"],
+      "w": ["Golden Globe", "Emmy", "Goldene Palme"],
+      "x": "Offiziell heißt er „Academy Award“. Der Emmy ist der wichtigste Fernsehpreis, die Goldene Palme der Hauptpreis in Cannes." },
+    { "id": "fil-002", "r": "de", "q": "Welches Filmfestival vergibt den Goldenen Bären?", "a": "Die Berlinale", "alt": ["Berlinale", "Berlin", "Internationale Filmfestspiele Berlin"],
+      "w": ["Die Filmfestspiele von Cannes", "Die Filmfestspiele von Venedig", "Das Sundance Festival"],
+      "x": "Der Bär ist das Berliner Wappentier. In Venedig gibt es den Goldenen Löwen, in Cannes die Goldene Palme." },
+    { "id": "fil-003", "r": "welt", "q": "Welcher Regisseur drehte „Psycho“ (1960) und gilt als „Master of Suspense“?", "a": "Alfred Hitchcock", "alt": ["Hitchcock"],
+      "w": ["Stanley Kubrick", "Orson Welles", "Billy Wilder"],
+      "x": "Hitchcock perfektionierte die Spannung: Der Zuschauer weiß mehr als die Figuren und wartet darauf, dass etwas passiert." },
+    { "id": "fil-004", "lvl": 2, "r": "de", "q": "Wofür steht die Abkürzung ARD?", "inp": false, "a": "Arbeitsgemeinschaft der öffentlich-rechtlichen Rundfunkanstalten der Bundesrepublik Deutschland",
+      "w": ["Allgemeiner Rundfunkdienst Deutschland", "Anstalt für Rundfunk und Darbietung", "Allgemeiner Deutscher Rundfunkverbund"],
+      "x": "Die ARD ist ein Verbund aus neun Landesrundfunkanstalten wie WDR, NDR und BR sowie der Deutschen Welle. Ihr Fernsehprogramm heißt „Das Erste“.", "wp": "ARD" },
+    { "id": "fil-005", "r": "de", "q": "Welche Krimireihe läuft seit 1970 sonntags im Ersten?", "a": "Tatort", "w": ["Derrick", "Polizeiruf 110", "Der Alte"],
+      "x": "Der „Tatort“ ist die langlebigste Krimireihe im deutschen Fernsehen. Jede Landesrundfunkanstalt schickt eigene Ermittler ins Rennen." },
+    { "id": "fil-006", "r": "welt", "q": "In welchem Jahr kam der erste „Star Wars“-Film in die Kinos?", "a": "1977", "w": ["1975", "1980", "1983"],
+      "x": "George Lucas’ Film machte Spezialeffekte und Merchandising zum großen Geschäft. Er gilt als Beginn des modernen Blockbuster-Kinos." },
+    { "id": "fil-007", "r": "welt", "q": "Wie heißt die berühmteste Figur von Charlie Chaplin?", "a": "Der Tramp", "alt": ["Tramp", "The Tramp", "Der Vagabund"],
+      "w": ["Der Clown", "Der Diktator", "Der Kid"],
+      "x": "Melone, Spazierstock und Watschelgang: Der Tramp machte Chaplin in der Stummfilmzeit weltberühmt. „Der große Diktator“ (1940) war Chaplins Satire auf Hitler." },
+    { "id": "fil-008", "r": "de", "q": "Welche Nachrichtensendung läuft seit 1952 im Ersten und ist die älteste noch laufende im deutschen Fernsehen?", "a": "Tagesschau", "alt": ["Die Tagesschau"],
+      "w": ["heute", "RTL Aktuell", "Tagesthemen"],
+      "x": "Die Hauptausgabe um 20 Uhr ist die meistgesehene Nachrichtensendung in Deutschland. Die „heute“-Nachrichten des ZDF gibt es seit 1963." }
+  ]
+}
